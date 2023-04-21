@@ -21,7 +21,7 @@
 
 ## 비즈니스 로직
 
-> [주요 비즈니스로직 보러가기](https://github.com/moonkorea00/haduri-zzal-bang/wiki/%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%A1%9C%EC%A7%81)
+> [주요 비즈니스 로직 보러가기](https://github.com/moonkorea00/haduri-zzal-bang/wiki/%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%A1%9C%EC%A7%81)
 
 - [ ] 이미지 업로드
 
