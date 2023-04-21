@@ -11,7 +11,7 @@
 
 ## View
 
-> 화면설계 보러가기
+> [화면설계 보러가기](https://github.com/moonkorea00/haduri-zzal-bang/wiki/View)
 
 - [ ] 와이어프레임
 
@@ -21,9 +21,13 @@
 
 ## 비즈니스 로직
 
-> 주요 비즈니스로직 보러가기
+> [주요 비즈니스로직 보러가기](https://github.com/moonkorea00/haduri-zzal-bang/wiki/%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%A1%9C%EC%A7%81)
+
+- [ ] 이미지 업로드
 
 - [ ] 화질 압축
+
+- [ ] 화질 업데이트 함수 지연 실행
 
 ## 관련 블로그 글
 > 화질 압축 : [Canvas API로 이미지 편집하기](https://www.moonkorea.dev/Javascript-canvas-api%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8E%B8%EC%A7%91%ED%95%98%EA%B8%B0)
